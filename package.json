@@ -1,0 +1,15 @@
+{
+  "name": "futurepath",
+  "version": "1.0.0",
+  "description": "Education Hub and FuturePath real-time chat application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "socket.io": "^4.8.1"
+  }
+}

@@ -1,0 +1,559 @@
+/* ===================================
+   EDUCATION HUB - MAIN STYLES
+=================================== */
+
+:root {
+    --navy: #571022;
+    --blue: #1e4c82;
+    --gold: #c49a45;
+    --cream: #fffaf0;
+    --white: #ffffff;
+    --text: #263247;
+    --muted: #68758a;
+    --border: #e0e6ef;
+    --background: #f5f7fb;
+    --shadow: 0 12px 35px rgba(16, 46, 87, 0.09);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+section {
+    scroll-margin-top: 100px;
+}
+
+
+/* ===================================
+   HEADER
+=================================== */
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 16px 6%;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+.logo {
+    width: 76px;
+    height: 76px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.brand-text h1 {
+    margin: 0;
+    font-size: 25px;
+    color: var(--navy);
+}
+
+.brand-text p {
+    margin: 0;
+    color: var(--gold);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.site-header nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.site-header nav a {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.site-header nav a:hover {
+    color: var(--gold);
+}
+
+
+/* ===================================
+   HERO
+=================================== */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 90px 9%;
+    background: linear-gradient(
+        120deg,
+        #102e57,
+        #1e4c82
+    );
+    color: var(--white);
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.hero h2 {
+    margin: 15px 0;
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.15;
+}
+
+.hero p {
+    max-width: 600px;
+    color: #e0e9f5;
+    font-size: 17px;
+    margin-bottom: 28px;
+}
+
+.primary-button {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 13px 24px;
+    border-radius: 8px;
+    font-weight: 800;
+}
+
+.primary-button:hover {
+    background: #e0b963;
+}
+
+.hero-symbol {
+    font-size: clamp(100px, 18vw, 190px);
+    line-height: 1;
+}
+
+
+/* ===================================
+   GENERAL SECTIONS
+=================================== */
+
+.section {
+    padding: 70px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: clamp(27px, 4vw, 38px);
+    margin: 8px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    margin: 8px 0;
+}
+
+
+/* ===================================
+   COURSE SEARCH AND CARDS
+=================================== */
+
+.search-box {
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 15px 18px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--white);
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(30, 76, 130, 0.1);
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.course-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-bottom: 4px solid var(--gold);
+    border-radius: 15px;
+    padding: 28px;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-4px);
+}
+
+.course-card h3 {
+    color: var(--navy);
+    font-size: 25px;
+    margin: 0 0 12px;
+}
+
+.course-card p {
+    color: var(--muted);
+    margin: 0;
+}
+
+
+/* ===================================
+   CHAT CARDS
+=================================== */
+
+.chat-card {
+    max-width: 950px;
+    margin: 0 auto;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.chat-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+    background: var(--cream);
+    border-bottom: 1px solid var(--border);
+}
+
+.bot-avatar {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 24px;
+}
+
+.chat-header h3 {
+    margin: 0;
+    color: var(--navy);
+}
+
+.chat-header p {
+    margin: 3px 0 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* ===================================
+   CHAT MESSAGES
+=================================== */
+
+.messages {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    height: 350px;
+    padding: 22px;
+    overflow-y: auto;
+    background: #fbfcff;
+}
+
+.message {
+    max-width: 85%;
+    align-self: flex-start;
+    padding: 13px 16px;
+    border-radius: 12px;
+    background: #edf3fb;
+    border: 1px solid #e0e9f5;
+    overflow-wrap: anywhere;
+}
+
+.message strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--navy);
+    font-size: 13px;
+}
+
+.message p {
+    margin: 0;
+    white-space: pre-wrap;
+    line-height: 1.65;
+}
+
+.message small {
+    display: block;
+    text-align: right;
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.bot-message {
+    max-width: 95%;
+    border-left: 4px solid var(--blue);
+    background: #edf4ff;
+}
+
+.user-message {
+    align-self: flex-end;
+    background: #fff5df;
+    border-color: #f0dfb9;
+}
+
+.welcome-message {
+    color: var(--muted);
+}
+
+
+/* ===================================
+   CHAT FORM
+=================================== */
+
+.chat-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 18px;
+    border-top: 1px solid var(--border);
+    background: var(--white);
+}
+
+.chat-form input {
+    min-width: 0;
+    flex: 1;
+    padding: 13px 15px;
+    border: 1px solid #d7deea;
+    border-radius: 9px;
+    outline: none;
+}
+
+.chat-form input:focus {
+    border-color: var(--blue);
+}
+
+.chat-form button {
+    padding: 13px 19px;
+    border: 0;
+    border-radius: 9px;
+    background: var(--navy);
+    color: var(--white);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.chat-form button:hover {
+    background: var(--blue);
+}
+
+.chat-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.privacy-note {
+    padding: 0 18px 18px;
+    margin: 0;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+
+/* ===================================
+   CONNECTION STATUS
+=================================== */
+
+#connectionStatus {
+    color: #a35b20;
+}
+
+#connectionStatus.connected {
+    color: #18834b;
+}
+
+
+/* ===================================
+   FOOTER
+=================================== */
+
+.site-footer {
+    text-align: center;
+    padding: 35px 20px;
+    background: var(--navy);
+    color: var(--white);
+}
+
+.site-footer p {
+    margin: 6px 0;
+    color: #e0e9f5;
+    font-size: 14px;
+}
+
+.footer-brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+}
+
+.footer-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+
+/* ===================================
+   RESPONSIVE DESIGN
+=================================== */
+
+@media (max-width: 900px) {
+
+    .site-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .site-header nav {
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    .course-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .site-header {
+        padding: 12px 5%;
+    }
+
+    .logo {
+        width: 58px;
+        height: 58px;
+    }
+
+    .brand-text h1 {
+        font-size: 21px;
+    }
+
+    .site-header nav {
+        gap: 12px;
+    }
+
+    .site-header nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 55px 6%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-symbol {
+        align-self: center;
+        font-size: 100px;
+    }
+
+    .section {
+        padding: 50px 5%;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .course-card {
+        padding: 22px;
+    }
+
+    .messages {
+        height: 320px;
+        padding: 14px;
+    }
+
+    .message {
+        max-width: 95%;
+    }
+
+    .chat-form {
+        flex-wrap: wrap;
+        padding: 12px;
+    }
+
+    .chat-form input {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    .chat-form button {
+        width: 100%;
+    }
+
+}
